@@ -1,0 +1,27 @@
+{
+  "name": "budgetbuddy",
+  "version": "1.0.0",
+  "description": "Smart Personal Budgeting and Shared Expense Management",
+  "main": "sw.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android",
+    "build:apk": "powershell -ExecutionPolicy Bypass -File ./scripts/build-apk.ps1 -BuildType debug",
+    "build:apk:release": "powershell -ExecutionPolicy Bypass -File ./scripts/build-apk.ps1 -BuildType release",
+    "setup:android": "powershell -ExecutionPolicy Bypass -File ./scripts/setup-android.ps1"
+  },
+  "keywords": ["budgeting", "expense", "capacitor", "android"],
+  "type": "commonjs",
+  "devDependencies": {
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/cli": "^9.2.0",
+    "@capacitor/core": "^9.2.0"
+  }
+}

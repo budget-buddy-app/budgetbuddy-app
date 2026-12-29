@@ -1,0 +1,22 @@
+{
+  "appId": "edu.indus.budgetbuddy",
+  "appName": "BudgetBuddy",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "buildOptions": {
+      "keystorePath": "android/budgetbuddy.keystore",
+      "keystorePassword": "",
+      "keystoreAlias": "budgetbuddy",
+      "keystoreAliasPassword": "",
+      "releaseType": "APK"
+    }
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#1B6E50",
+      "showSpinner": false
+    }
+  }
+}
